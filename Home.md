@@ -1,0 +1,5 @@
+**Terceira Guerra Mundial 
+
+A criação desse jogo foi uma experiência única, já que não tinha feito nada parecido antes. A ideia do jogo era simular a terceira guerra mundial, onde a gente pegou problemas que ocorrem atualmente que podem vir a se tornar conflitos futuros e aplicamos na história do jogo. Tivemos vários tópicos para seguir para que houvesse organizacão, como por exemplo: regras, história, mapa, etc. A coisa mais importante n
+
+  
